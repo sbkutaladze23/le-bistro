@@ -1,12 +1,15 @@
 :root {
-  --bg-page: #f6f1e7;
+  --bg-page: #f7f4ef;
   --bg-beige: #e9e1d4;
-  --bg-card: #fdfaf2;
+  --bg-card: #ffffff;
   --brand-dark: #4f1d24;
   --brand-hover: #3b141a;
+  --badge-bg: #a98545;
+  --top-btn-bg: #5c1a23;
+  --text-light: #fdfaf2;
   --text-main: #231819;
   --text-muted: #706462;
-  --border-color: #c3b59c;
+  --border-color: #dfd6ca;
 }
 
 * {
@@ -21,14 +24,17 @@ html {
 
 body {
   font-family: "Noto Sans Georgian", sans-serif;
+  font-size: 1.0625rem;
   background-color: var(--bg-page);
   color: var(--text-main);
   line-height: 1.5;
+  overflow-x: hidden;
 }
 
 img {
   display: block;
   max-width: 100%;
+  height: auto;
 }
 
 a {
@@ -37,19 +43,21 @@ a {
 }
 
 .container {
-  max-width: 1120px;
+  width: 100%;
+  max-width: 1200px;
   margin: 0 auto;
-  padding: 0 24px;
+  padding-left: 8%;
+  padding-right: 8%;
 }
 
 .btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 12px 24px;
+  padding: 0.75rem 1.5rem;
   border-radius: 6px;
   font-family: inherit;
-  font-size: 13px;
+  font-size: 1rem;
   font-weight: 500;
   cursor: pointer;
   border: 1px solid transparent;
@@ -57,13 +65,13 @@ a {
 }
 
 .btn-sm {
-  padding: 9px 16px;
-  font-size: 12px;
+  padding: 0.5625rem 1rem;
+  font-size: 0.875rem;
 }
 
 .btn-primary {
   background-color: var(--brand-dark);
-  color: #ffffff;
+  color: var(--text-light);
 }
 
 .btn-primary:hover {
@@ -87,52 +95,47 @@ a {
   font-weight: 600;
 }
 
-.btn-light:hover {
-  background-color: #f3ece8;
-}
-
 .header {
-  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
-  padding: 18px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--bg-page);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  padding: 1.125rem 0;
 }
 
-.header-inner {
+.header-bar {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
-}
-
-.logo {
-  display: flex;
-  flex-direction: column;
+  gap: 1rem 2rem;
 }
 
 .logo-title {
-  font-family: "Playfair Display", serif;
-  font-size: 22px;
+  font-family: "Noto Serif Georgian", serif;
+  font-size: 1.75rem;
   font-weight: 700;
   color: var(--brand-dark);
   line-height: 1.1;
 }
 
 .logo-sub {
-  font-size: 8px;
-  letter-spacing: 2px;
+  font-size: 0.6875rem;
+  letter-spacing: 0.125rem;
   color: var(--text-muted);
-  margin-top: 2px;
+  margin-top: 0.125rem;
 }
 
-.nav {
+.main-nav {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 32px;
-  margin-right: auto;
-  margin-left: 60px;
+  gap: 0.75rem 2rem;
 }
 
 .nav-link {
-  font-size: 13px;
+  font-size: 0.9375rem;
   color: var(--text-muted);
   transition: color 0.2s;
 }
@@ -143,115 +146,132 @@ a {
   font-weight: 600;
 }
 
-.hero {
-  padding: 64px 0 80px;
+.hero-section {
+  padding: 4rem 0 5rem;
 }
 
-.hero-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
+.hero {
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 48px;
+  gap: 16px 48px;
+}
+
+.hero-text {
+  flex: 1 1 320px;
+}
+
+.hero-media {
+  flex: 1 1 320px;
 }
 
 .eyebrow {
-  font-size: 12px;
+  font-size: 0.875rem;
   color: var(--text-muted);
-  margin-bottom: 12px;
+  margin-bottom: 0.75rem;
 }
 
 .hero-title {
-  font-size: 42px;
+  font-family: "Noto Serif Georgian", serif;
+  font-size: clamp(2rem, 4vw, 3.25rem);
   font-weight: 700;
-  line-height: 1.2;
+  line-height: 1.18;
   color: var(--text-main);
-  margin-bottom: 20px;
+  margin-bottom: 1.25rem;
 }
 
 .hero-desc {
-  font-size: 15px;
+  font-size: 1.0625rem;
   color: var(--text-muted);
-  max-width: 440px;
-  margin-bottom: 28px;
+  max-width: 30rem;
+  margin-bottom: 1.75rem;
 }
 
-.hero-actions {
+.hero-buttons {
   display: flex;
-  gap: 12px;
+  flex-wrap: wrap;
+  gap: 1rem 0.75rem;
 }
 
 .hero-image {
   width: 100%;
-  height: 360px;
-  object-fit: cover;
   border-radius: 14px;
   box-shadow: 0 18px 40px rgba(35, 24, 25, 0.12);
 }
 
 .features {
   background-color: var(--bg-beige);
-  padding: 56px 0;
+  padding: 3.5rem 0;
 }
 
-.features-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 36px;
+.features-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   text-align: center;
+  gap: 1rem 2.25rem;
+}
+
+.feature {
+  flex: 1 1 220px;
 }
 
 .feature-icon {
-  width: 44px;
-  height: 44px;
+  width: 2.75rem;
+  height: 2.75rem;
   border-radius: 50%;
   background-color: var(--brand-dark);
-  color: #ffffff;
+  color: var(--text-light);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 16px;
+  margin-bottom: 1rem;
 }
 
 .feature-title {
-  font-size: 16px;
+  font-family: "Noto Serif Georgian", serif;
+  font-size: 1.375rem;
   font-weight: 700;
-  margin-bottom: 8px;
+  margin-bottom: 0.5rem;
 }
 
 .feature-text {
-  font-size: 13px;
+  font-size: 0.9375rem;
   color: var(--text-muted);
-  max-width: 280px;
+  max-width: 18rem;
   margin: 0 auto;
 }
 
 .menu-section {
-  padding: 80px 0 60px;
+  padding: 5rem 0 3.75rem;
 }
 
 .section-head {
   text-align: center;
-  margin-bottom: 44px;
+  margin-bottom: 2.75rem;
 }
 
 .section-title {
-  font-size: 32px;
+  font-family: "Noto Serif Georgian", serif;
+  font-size: 2.25rem;
   font-weight: 700;
-  margin-bottom: 8px;
+  margin-bottom: 0.5rem;
 }
 
 .section-subtitle {
-  font-size: 14px;
+  font-size: 0.9375rem;
   color: var(--text-muted);
 }
 
-.cards-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
+.menu-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
 }
 
-.dish-card {
+.card {
+  position: relative;
+  flex: 1 1 260px;
   background-color: var(--bg-card);
   border-radius: 12px;
   overflow: hidden;
@@ -261,14 +281,27 @@ a {
   flex-direction: column;
 }
 
-.dish-img {
+.badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  background-color: var(--badge-bg);
+  color: var(--text-light);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 9999px;
+}
+
+.card img {
   width: 100%;
-  height: 220px;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
 }
 
 .dish-body {
-  padding: 20px;
+  padding: 1.25rem;
   display: flex;
   flex-direction: column;
   flex-grow: 1;
@@ -277,147 +310,151 @@ a {
 .dish-top {
   display: flex;
   justify-content: space-between;
-  align-items: center;
-  margin-bottom: 10px;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin-bottom: 0.625rem;
 }
 
 .dish-name {
-  font-size: 17px;
+  font-family: "Noto Serif Georgian", serif;
+  font-size: 1.375rem;
   font-weight: 700;
 }
 
 .dish-price {
-  font-size: 16px;
+  font-size: 1.1875rem;
   font-weight: 700;
   color: var(--brand-dark);
 }
 
 .dish-desc {
-  font-size: 13px;
+  font-size: 0.9375rem;
   color: var(--text-muted);
-  margin-bottom: 24px;
+  margin-bottom: 1.5rem;
   flex-grow: 1;
 }
 
 .btn-card {
   align-self: flex-end;
-  padding: 8px 14px;
-  font-size: 12px;
+  padding: 0.5rem 0.875rem;
+  font-size: 0.875rem;
 }
 
 .cta-section {
-  padding: 20px 0 80px;
+  padding: 1.25rem 0 5rem;
 }
 
-.cta-box {
+.booking {
   background-color: var(--brand-dark);
-  color: #ffffff;
+  color: var(--text-light);
   border-radius: 12px;
-  padding: 40px 48px;
+  padding: 2.5rem 3rem;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 24px;
+  gap: 1rem 1.5rem;
 }
 
 .cta-title {
-  font-size: 26px;
+  font-family: "Noto Serif Georgian", serif;
+  font-size: 2.25rem;
   font-weight: 700;
-  margin-bottom: 6px;
+  margin-bottom: 0.375rem;
 }
 
 .cta-subtitle {
-  font-size: 13px;
-  color: rgba(255, 255, 255, 0.78);
+  font-size: 0.9375rem;
+  color: rgba(253, 250, 242, 0.8);
 }
 
 .footer {
   background-color: #361217;
-  color: #ffffff;
-  padding: 60px 0 28px;
+  color: var(--text-light);
+  padding: 3.75rem 0 1.75rem;
 }
 
-.footer-grid {
-  display: grid;
-  grid-template-columns: 1.5fr 1fr 1fr 1fr;
-  gap: 32px;
-  padding-bottom: 44px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  padding-bottom: 2.75rem;
+  border-bottom: 1px solid rgba(253, 250, 242, 0.12);
+}
+
+.footer-brand {
+  flex: 1 1 260px;
+}
+
+.footer-col {
+  flex: 1 1 160px;
 }
 
 .footer-logo {
-  font-family: "Playfair Display", serif;
-  font-size: 20px;
+  font-family: "Noto Serif Georgian", serif;
+  font-size: 1.75rem;
   font-weight: 700;
-  margin-bottom: 12px;
+  margin-bottom: 0.75rem;
 }
 
 .footer-about,
 .footer-col p {
-  font-size: 12px;
+  font-size: 0.875rem;
   line-height: 1.7;
-  color: rgba(255, 255, 255, 0.68);
+  color: rgba(253, 250, 242, 0.72);
 }
 
 .footer-heading {
-  font-size: 13px;
+  font-size: 1rem;
   font-weight: 600;
-  margin-bottom: 12px;
+  margin-bottom: 0.75rem;
 }
 
 .footer-bottom {
-  padding-top: 22px;
+  padding-top: 1.375rem;
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
+  gap: 16px 48px;
 }
 
 .copyright {
-  font-size: 11px;
-  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.875rem;
+  color: rgba(253, 250, 242, 0.58);
 }
 
 .socials {
   display: flex;
-  gap: 10px;
+  gap: 0.625rem;
 }
 
 .social-link {
-  width: 30px;
-  height: 30px;
+  width: 1.875rem;
+  height: 1.875rem;
   border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.25);
+  border: 1px solid rgba(253, 250, 242, 0.25);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 13px;
-  color: rgba(255, 255, 255, 0.85);
-  transition: 0.2s;
+  font-size: 0.875rem;
+  color: var(--text-light);
 }
 
-.social-link:hover {
-  background-color: rgba(255, 255, 255, 0.15);
+.to-top {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 90;
+  background-color: var(--top-btn-bg);
+  color: var(--text-light);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  padding: 12px 18px;
+  border-radius: 9999px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
 }
 
-@media (max-width: 860px) {
-  .nav {
-    display: none;
-  }
-
-  .hero-grid,
-  .features-grid,
-  .cards-grid,
-  .footer-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .hero-title {
-    font-size: 32px;
-  }
-
-  .cta-box {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 32px 24px;
-  }
+.to-top:hover {
+  background-color: var(--brand-hover);
 }

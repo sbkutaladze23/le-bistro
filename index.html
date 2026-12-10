@@ -25,43 +25,40 @@
   </head>
   <body>
     <header class="header">
-      <div class="container header-inner">
-        <!-- Logo -->
+      <div class="container header-bar">
         <a href="#" class="logo">
           <span class="logo-title">Le Bistro</span>
           <span class="logo-sub">BY IT STEP</span>
         </a>
 
-        <!-- Navigation -->
-        <nav class="nav" aria-label="მთავარი ნავიგაცია">
+        <nav class="main-nav" aria-label="მთავარი ნავიგაცია">
           <a href="#home" class="nav-link active">მთავარი</a>
           <a href="#menu" class="nav-link">მენიუ</a>
           <a href="#about" class="nav-link">ჩვენ შესახებ</a>
           <a href="#contacts" class="nav-link">კონტაქტი</a>
         </nav>
 
-        <!-- Button -->
         <a href="#reserve" class="btn btn-primary btn-sm">მაგიდის დაჯავშნა</a>
       </div>
     </header>
 
     <main>
-      <section class="hero" id="home">
-        <div class="container hero-grid">
-          <div class="hero-content">
+      <section class="hero-section" id="home">
+        <div class="container hero">
+          <div class="hero-text">
             <p class="eyebrow">ვერა • თბილისი</p>
             <h1 class="hero-title">ფრანგული სამზარეულო თბილისის გულში</h1>
             <p class="hero-desc">
               კლასიკური კერძები, თბილი ატმოსფერო და ახლად გამომცხვარი პური —
               ყოველდღე, შუადღიდან გვიან საღამომდე.
             </p>
-            <div class="hero-actions">
+            <div class="hero-buttons">
               <a href="#menu" class="btn btn-primary">მენიუს ნახვა</a>
               <a href="#reserve" class="btn btn-outline">დაჯავშნა</a>
             </div>
           </div>
 
-          <div class="hero-image-wrap">
+          <div class="hero-media">
             <img
               src="./assets/HeroImage.jpg"
               alt="ფრანგული კერძი"
@@ -72,8 +69,8 @@
       </section>
 
       <section class="features" id="about">
-        <div class="container features-grid">
-          <article class="feature-item">
+        <div class="container features-list">
+          <article class="feature">
             <div class="feature-icon" aria-hidden="true">
               <svg
                 width="20"
@@ -98,7 +95,7 @@
             </p>
           </article>
 
-          <article class="feature-item">
+          <article class="feature">
             <div class="feature-icon" aria-hidden="true">
               <svg
                 width="20"
@@ -123,7 +120,7 @@
             </p>
           </article>
 
-          <article class="feature-item">
+          <article class="feature">
             <div class="feature-icon" aria-hidden="true">
               <svg
                 width="20"
@@ -157,8 +154,9 @@
             </p>
           </div>
 
-          <div class="cards-grid">
-            <article class="dish-card">
+          <div class="menu-list">
+            <article class="card">
+              <span class="badge">შეფის რჩეული</span>
               <img
                 src="./assets/Duck Confit.jpg"
                 alt="Duck Confit"
@@ -178,7 +176,8 @@
               </div>
             </article>
 
-            <article class="dish-card">
+            <article class="card">
+              <span class="badge">ახალი</span>
               <img
                 src="./assets/Quiche Lorraine.jpg"
                 alt="Quiche Lorraine"
@@ -199,7 +198,8 @@
               </div>
             </article>
 
-            <article class="dish-card">
+            <article class="card">
+              <span class="badge">ახალი</span>
               <img
                 src="./assets/Crème Brûlée.jpg"
                 alt="Crème Brûlée"
@@ -222,7 +222,7 @@
 
       <section class="cta-section" id="reserve">
         <div class="container">
-          <div class="cta-box">
+          <div class="booking">
             <div class="cta-text">
               <h2 class="cta-title">დაჯავშნე მაგიდა დღესვე</h2>
               <p class="cta-subtitle">
@@ -238,7 +238,7 @@
 
     <footer class="footer" id="contacts">
       <div class="container">
-        <div class="footer-grid">
+        <div class="footer-top">
           <div class="footer-brand">
             <div class="footer-logo">Le Bistro</div>
             <p class="footer-about">
@@ -288,5 +288,7 @@
         </div>
       </div>
     </footer>
+
+    <a href="#" class="to-top">↑ ზემოთ</a>
   </body>
 </html>
