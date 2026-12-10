@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>le bistro</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="./assets/restaurant_icon.png" type="image/png" />
+
+    <!-- Noto Serif Georgian fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Noto+Serif+Georgian:wght@100..900&family=Redaction+10:ital,wght@0,400;0,700;1,400&family=Redaction+50:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Noto Sans Georgian fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Noto+Sans+Georgian:wght@100..900&family=Noto+Serif+Georgian:wght@100..900&family=Redaction+10:ital,wght@0,400;0,700;1,400&family=Redaction+50:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-inner">
+        <!-- Logo -->
+        <a href="#" class="logo">
+          <span class="logo-title">Le Bistro</span>
+          <span class="logo-sub">BY IT STEP</span>
+        </a>
+
+        <!-- Navigation -->
+        <nav class="nav" aria-label="მთავარი ნავიგაცია">
+          <a href="#home" class="nav-link active">მთავარი</a>
+          <a href="#menu" class="nav-link">მენიუ</a>
+          <a href="#about" class="nav-link">ჩვენ შესახებ</a>
+          <a href="#contacts" class="nav-link">კონტაქტი</a>
+        </nav>
+
+        <!-- Button -->
+        <a href="#reserve" class="btn btn-primary btn-sm">მაგიდის დაჯავშნა</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="eyebrow">ვერა • თბილისი</p>
+            <h1 class="hero-title">ფრანგული სამზარეულო თბილისის გულში</h1>
+            <p class="hero-desc">
+              კლასიკური კერძები, თბილი ატმოსფერო და ახლად გამომცხვარი პური —
+              ყოველდღე, შუადღიდან გვიან საღამომდე.
+            </p>
+            <div class="hero-actions">
+              <a href="#menu" class="btn btn-primary">მენიუს ნახვა</a>
+              <a href="#reserve" class="btn btn-outline">დაჯავშნა</a>
+            </div>
+          </div>
+
+          <div class="hero-image-wrap">
+            <img
+              src="./assets/HeroImage.jpg"
+              alt="ფრანგული კერძი"
+              class="hero-image"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="features" id="about">
+        <div class="container features-grid">
+          <article class="feature-item">
+            <div class="feature-icon" aria-hidden="true">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"
+                />
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+              </svg>
+            </div>
+            <h2 class="feature-title">ახალი პროდუქტები</h2>
+            <p class="feature-text">
+              ბოსტნეულს და ხორცს ყოველ დილით ადგილობრივი ფერმერებისგან
+              ვყიდულობთ.
+            </p>
+          </article>
+
+          <article class="feature-item">
+            <div class="feature-icon" aria-hidden="true">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M17 21a1 1 0 0 0 1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 0 1 1Z"
+                />
+                <path d="M6 17h12" />
+              </svg>
+            </div>
+            <h2 class="feature-title">ფრანგი შეფი</h2>
+            <p class="feature-text">
+              შეფი ლიონიდანაა და კლასიკურ რეცეპტებს ოცდაათწლიანი გამოცდილებით
+              ამზადებს.
+            </p>
+          </article>
+
+          <article class="feature-item">
+            <div class="feature-icon" aria-hidden="true">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+            </div>
+            <h2 class="feature-title">ღიაა ყოველდღე</h2>
+            <p class="feature-text">
+              გელოდებით 12:00-დან 23:00-მდე, შაბათ-კვირასაც.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="menu-section" id="menu">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">მენიუ</p>
+            <h2 class="section-title">შეფის რჩეული</h2>
+            <p class="section-subtitle">
+              ამ კვირის სამი კერძი, რომელსაც შეფი განსაკუთრებით გირჩევთ.
+            </p>
+          </div>
+
+          <div class="cards-grid">
+            <article class="dish-card">
+              <img
+                src="./assets/Duck Confit.jpg"
+                alt="Duck Confit"
+                class="dish-img"
+              />
+              <div class="dish-body">
+                <div class="dish-top">
+                  <h3 class="dish-name">Duck Confit</h3>
+                  <span class="dish-price">₾36</span>
+                </div>
+                <p class="dish-desc">
+                  იხვის ბარკალი საკუთარ ცხიმში, შემწვარი კარტოფილით.
+                </p>
+                <button type="button" class="btn btn-outline btn-card">
+                  კალათაში დამატება
+                </button>
+              </div>
+            </article>
+
+            <article class="dish-card">
+              <img
+                src="./assets/Quiche Lorraine.jpg"
+                alt="Quiche Lorraine"
+                class="dish-img"
+              />
+              <div class="dish-body">
+                <div class="dish-top">
+                  <h3 class="dish-name">Quiche Lorraine</h3>
+                  <span class="dish-price">₾15</span>
+                </div>
+                <p class="dish-desc">
+                  ღია ღვეზელი ბეკონით, კვერცხითა და ნაღებით. მიირთმევა მწვანე
+                  სალათთან ერთად.
+                </p>
+                <button type="button" class="btn btn-outline btn-card">
+                  კალათაში დამატება
+                </button>
+              </div>
+            </article>
+
+            <article class="dish-card">
+              <img
+                src="./assets/Crème Brûlée.jpg"
+                alt="Crème Brûlée"
+                class="dish-img"
+              />
+              <div class="dish-body">
+                <div class="dish-top">
+                  <h3 class="dish-name">Crème Brûlée</h3>
+                  <span class="dish-price">₾13</span>
+                </div>
+                <p class="dish-desc">ვანილის კრემი შაქრის ხრაშუნა ქერქით.</p>
+                <button type="button" class="btn btn-outline btn-card">
+                  კალათაში დამატება
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-section" id="reserve">
+        <div class="container">
+          <div class="cta-box">
+            <div class="cta-text">
+              <h2 class="cta-title">დაჯავშნე მაგიდა დღესვე</h2>
+              <p class="cta-subtitle">
+                შაბათ-კვირას ადგილები სწრაფად ივსება — დაგვირეკე ან დაჯავშნე
+                საიტზე.
+              </p>
+            </div>
+            <a href="#contacts" class="btn btn-light">მაგიდის დაჯავშნა</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contacts">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-logo">Le Bistro</div>
+            <p class="footer-about">
+              ფრანგული ბისტრო ვერაზე.<br />
+              კლასიკური სამზარეულო და თბილი ოთახები.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-heading">მისამართი</h3>
+            <p>ვაჟა-ფშაველას გამზ. 12<br />თბილისი</p>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-heading">სამუშაო საათები</h3>
+            <p>ორშ–პარ: 12:00–23:00<br />შაბ–კვ: 12:00–00:00</p>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-heading">კონტაქტი</h3>
+            <p>+995 32 200 00 00<br />hello@lebistro.ge</p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="copyright">© 2026 Le Bistro. ყველა უფლება დაცულია.</p>
+          <div class="socials">
+            <a href="#" class="social-link" aria-label="Facebook">f</a>
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path
+                  d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                ></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="TikTok">♪</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
